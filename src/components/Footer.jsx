@@ -34,7 +34,7 @@ export default function Footer() {
                 </div>
             </div>
             <p className="pt-4 text-center pb-5">
-                Copyright 2024 © <a href="">North</a>. All Right Reserved.
+                Copyright 2026 © <a href="">North</a>. All Right Reserved.
             </p>
         </footer>
     );
